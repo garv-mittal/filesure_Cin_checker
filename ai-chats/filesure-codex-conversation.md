@@ -55,7 +55,7 @@ A CIN contains **21 characters**, divided into six fields. The government’s An
 For the assignment’s example, `L17110MH1973PLC019786`:
 
 | Positions | Value    | Meaning                                      |
-|-----------|----------|----------------------------------------------|
+| --------- | -------- | -------------------------------------------- |
 | 1         | `L`      | Listed; `U` means unlisted                   |
 | 2–6       | `17110`  | Industry/activity code                       |
 | 7–8       | `MH`     | Maharashtra                                  |
@@ -74,7 +74,7 @@ These are **characters**, not “21 digits.” Preserve leading zeroes.
 The official manual documents the following ownership/type codes. These categories mix ownership, liability and company class; they do not provide a complete legal classification. [Official code table](https://des.delhi.gov.in/sites/default/files/DES/generic_multiple_files/asi_manual_2022-23.pdf#page=24)
 
 | Code          | Documented meaning                                            |
-|---------------|---------------------------------------------------------------|
+| ------------- | ------------------------------------------------------------- |
 | `PLC`         | Public limited Indian non-government company                  |
 | `PTC`         | Private limited Indian non-government company                 |
 | `GOI`         | Union government company                                      |
@@ -94,7 +94,7 @@ The standard domestic LLPIN format is **three uppercase letters, a hyphen, then 
 For a locally parsed LLPIN, show:
 
 | Requested field    | Appropriate result                                |
-|--------------------|---------------------------------------------------|
+| ------------------ | ------------------------------------------------- |
 | Company or LLP     | LLP                                               |
 | Listed/unlisted    | Not applicable to this CIN listing classification |
 | State              | Not encoded — lookup required                     |
@@ -144,7 +144,7 @@ Next.js supports static exports through `output: 'export'`; the result needs no 
 **Minimal stack**
 
 | Area         | Choice                                   |
-|--------------|------------------------------------------|
+| ------------ | ---------------------------------------- |
 | Framework    | Current stable Next.js and React         |
 | Language     | TypeScript with strict mode              |
 | Styling      | CSS Modules, CSS variables, system fonts |
@@ -187,7 +187,7 @@ Each result should contain the original input, normalized value, line number, id
 Use one labelled textarea, a “Check identifiers” button, “Try example” and “Clear.” Show result counts and a readable result per input. On desktop, a table works well; on mobile, use stacked cards with explicit field labels.
 
 | Case                                     | Expected handling                                        |
-|------------------------------------------|----------------------------------------------------------|
+| ---------------------------------------- | -------------------------------------------------------- |
 | Empty input                              | Helpful empty state; no error wall                       |
 | Blank lines / Windows line endings       | Ignore blank lines; preserve original line numbers       |
 | Lowercase / outer whitespace             | Normalize and show the normalized identifier             |
@@ -210,7 +210,7 @@ For this scope, start with **1,000 non-empty lines and 100,000 characters**, wit
 **Privacy, security and infrastructure**
 
 | Concern               | Implementation                                                                                                                                                                 |
-|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Privacy               | Keep pasted values only in browser memory. No analytics, session replay, local storage or input logging.                                                                       |
 | Accurate privacy copy | “Identifiers are processed in your browser and are not sent to our server.” Hosting still receives normal page-request metadata.                                               |
 | URLs                  | Never place identifiers in query strings or share links.                                                                                                                       |
@@ -231,7 +231,7 @@ If registry lookup is added later, introduce a same-origin server endpoint with 
 **Implementation plan — approximately three hours**
 
 | Time        | Deliverable                                                                      |
-|-------------|----------------------------------------------------------------------------------|
+| ----------- | -------------------------------------------------------------------------------- |
 | 0–20 min    | Scaffold Next.js, define result types, record researched rules and uncertainties |
 | 20–65 min   | Build parser, code mappings and focused validation tests                         |
 | 65–125 min  | Build responsive input/results UI, empty states, errors and pagination           |
@@ -254,7 +254,7 @@ The important acceptance criterion is that users can understand every result **w
 
 ## User
 
-Review \[[https://www.filesure.in\](https://www.filesure.in/)](https://www.filesure.in](https://www.filesure.in/)) and propose a design that fits its style. Make the page clear and professional for CAs, lawyers, and business owners, with good layouts for phones and laptops. Include empty, error, and long-input states.  
+Review \[[https://www.filesure.in\](https://www.filesure.in/)](<https://www.filesure.in](https://www.filesure.in/)>) and propose a design that fits its style. Make the page clear and professional for CAs, lawyers, and business owners, with good layouts for phones and laptops. Include empty, error, and long-input states.  
 Build the page using the design you find fit for the style of filesure.in . Support one identifier per line, clear validation errors, and decoded results. Handle spaces, lowercase input, blank lines, and duplicates consistently. Distinguish format validation from checking whether a company actually exists.  
 make a separate folder named assigment_filesure
 
